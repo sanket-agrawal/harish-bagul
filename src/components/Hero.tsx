@@ -67,8 +67,8 @@ export default function Hero() {
                 <div className="relative">
                     <div className="relative rounded-2xl overflow-hidden border border-slate-200 shadow-2xl bg-white group">
                         <Image
-                            src="/assets/images/loader.png"
-                            alt="Apollo Carmix 45FX Mobile Concrete Mixer"
+                            src="/assets/images/carmix-46fx.jpg"
+                            alt="Apollo Carmix 46FX Mobile Concrete Mixer"
                             width={700}
                             height={450}
                             className="w-full h-[400px] object-cover group-hover:scale-105 transition-transform duration-500"
@@ -83,8 +83,8 @@ export default function Hero() {
                             <Truck className="w-6 h-6" />
                         </div>
                         <div>
-                            <strong className="block text-slate-900 text-sm font-bold">Apollo Carmix 45FX</strong>
-                            <span className="text-xs text-slate-500">4.6 m³ Batch Yield | 270° Drum Slewing</span>
+                            <strong className="block text-slate-900 text-sm font-bold">Apollo Carmix 46FX</strong>
+                            <span className="text-xs text-slate-500">4.6 m³ Batch Yield | Reversible Driving Seat</span>
                         </div>
                     </div>
                 </div>

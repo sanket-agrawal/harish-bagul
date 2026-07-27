@@ -3,24 +3,28 @@ import './globals.css';
 
 export const metadata: Metadata = {
     metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000'),
-    title: 'Apollo Inffratech & Carmix Equipment | Harish Bagul Sales',
+    title: 'Rambo Equipments & Apollo Concrete Solutions | Harish Bhikan Bagul Sales',
     description:
-        'Official digital machinery catalog for Apollo Carmix Self-Loading Mobile Concrete Mixers, Concrete Batching Plants (30-120 m3/hr), Road Pavers, and Precast Culvert Plants led by Harish Bagul.',
+        'Official digital machinery catalog for Rambo Equipments & Apollo Concrete Solutions (Carmix Mixers, Batching Plants, Road Pavers) led by Harish Bhikan Bagul.',
     keywords: [
+        'Rambo Equipments',
+        'Apollo Concrete Solutions',
+        'Harish Bhikan Bagul',
         'Apollo Inffratech',
         'Apollo Carmix',
-        'Harish Bagul',
-        'Carmix 45FX',
+        'Carmix 23FX',
+        'Carmix 30FX',
+        'Carmix 46FX',
         'Self Loading Concrete Mixer',
         'Concrete Batching Plant ATP 60',
         'Road Pavers',
         'Precast Pipe Machines'
     ],
     openGraph: {
-        title: 'Apollo Inffratech & Carmix Digital Machinery Catalog',
+        title: 'Rambo Equipments & Apollo Concrete Solutions Catalog',
         description:
-            'Explore high-productivity Apollo Carmix self-loading mixers, RMC batching plants, road pavers, and precast infrastructure systems.',
-        images: ['/assets/images/loader.png'],
+            'Explore high-productivity Apollo Carmix self-loading mixers, RMC batching plants, road pavers, and precast infrastructure systems represented by Rambo Equipments.',
+        images: ['/assets/images/carmix-23fx.jpg'],
         type: 'website'
     }
 };
@@ -33,18 +37,18 @@ export default function RootLayout({
     const jsonLd = {
         '@context': 'https://schema.org',
         '@type': 'LocalBusiness',
-        name: 'Apollo Inffratech & Carmix Heavy Equipment - Harish Bagul',
-        image: '/assets/images/loader.png',
+        name: 'Rambo Equipments Pvt. Ltd. & Apollo Concrete Solutions - Harish Bhikan Bagul',
+        image: '/assets/images/carmix-23fx.jpg',
         description:
             'Concrete construction equipment, Apollo Carmix self-loading mobile mixers, RMC batching plants, and road paving machinery digital catalog.',
         telephone: '+91-9168360417',
-        email: 'info@apolloinffratech.com',
+        email: 'harishbagul79496@gmail.com',
         address: {
             '@type': 'PostalAddress',
-            streetAddress: 'Ahmedabad-Mehsana State Highway, Village: Rajpur',
-            addressLocality: 'Mehsana',
-            addressRegion: 'Gujarat',
-            postalCode: '382715',
+            streetAddress: 'Row House No. 101 & 102, Sr. No. 54, Dawat Hotel Lane, Near Nikhil Garden, Opp. Sudarshan Enclave Co-op. Hsg. Soc., Vadgaon Budruk',
+            addressLocality: 'Pune',
+            addressRegion: 'Maharashtra',
+            postalCode: '411041',
             addressCountry: 'IN'
         }
     };

@@ -83,7 +83,7 @@ export default function CatalogGrid({ onOpenSpecModal, onSelectForQuote }: Catal
                                 type="text"
                                 value={searchQuery}
                                 onChange={(e) => setSearchQuery(e.target.value)}
-                                placeholder="Search Carmix 45FX, ATP 60..."
+                                placeholder="Search Carmix 46FX, ATP 60..."
                                 className="w-full bg-slate-50 border border-slate-300 text-slate-900 text-xs rounded-xl pl-9 pr-3 py-2.5 outline-none focus:border-amber-500 transition-colors placeholder:text-slate-400"
                             />
                         </div>

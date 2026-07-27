@@ -58,7 +58,7 @@ export default function InquiryForm({ prefilledMachineModel = '', onShowToast }:
                 if (onShowToast) {
                     onShowToast(
                         'Inquiry Submitted Successfully!',
-                        'Thank you. Harish Bagul will contact you shortly.',
+                        'Thank you. Harish Bhikan Bagul will contact you shortly.',
                         'success'
                     );
                 }
@@ -111,15 +111,15 @@ export default function InquiryForm({ prefilledMachineModel = '', onShowToast }:
                                     </div>
                                     <div>
                                         <strong className="block text-xs font-bold text-slate-900">Direct Sales Call</strong>
-                                        <span className="text-xs text-slate-600">Call Harish Bagul</span>
+                                        <span className="text-xs text-slate-600">Call Harish Bhikan Bagul</span>
                                     </div>
                                 </div>
                                 <a
                                     href={`tel:${CLIENT_INFO.phoneClean}`}
                                     className="px-3.5 py-1.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-amber-500 font-bold text-xs shadow-xs transition-colors"
-                                    title="Call Harish Bagul"
+                                    title="Call Harish Bhikan Bagul"
                                 >
-                                    Call Harish Bagul
+                                    Call Harish Bhikan Bagul
                                 </a>
                             </div>
 
@@ -137,7 +137,7 @@ export default function InquiryForm({ prefilledMachineModel = '', onShowToast }:
                                     </div>
                                     <div>
                                         <strong className="block text-xs font-bold text-slate-900">WhatsApp Instant Chat</strong>
-                                        <span className="text-xs text-slate-600">WhatsApp Harish Bagul</span>
+                                        <span className="text-xs text-slate-600">WhatsApp Harish Bhikan Bagul</span>
                                     </div>
                                 </div>
                                 <a
@@ -145,9 +145,9 @@ export default function InquiryForm({ prefilledMachineModel = '', onShowToast }:
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="px-3.5 py-1.5 rounded-lg bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-xs shadow-xs transition-colors"
-                                    title="WhatsApp Harish Bagul"
+                                    title="WhatsApp Harish Bhikan Bagul"
                                 >
-                                    WhatsApp Harish Bagul
+                                    WhatsApp Harish Bhikan Bagul
                                 </a>
                             </div>
 
@@ -193,7 +193,7 @@ export default function InquiryForm({ prefilledMachineModel = '', onShowToast }:
                                     required
                                     value={formData.name}
                                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                                    placeholder="e.g. Harish Bagul"
+                                    placeholder="e.g. Harish Bhikan Bagul"
                                     className="w-full bg-slate-50 border border-slate-300 text-slate-900 text-xs rounded-lg p-3 outline-none focus:border-amber-500 transition-colors"
                                 />
                             </div>
@@ -300,7 +300,7 @@ export default function InquiryForm({ prefilledMachineModel = '', onShowToast }:
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="px-5 py-3.5 rounded-lg bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-xs uppercase tracking-wider shadow-md flex items-center justify-center gap-2 transition-all"
-                                title="WhatsApp Harish Bagul"
+                                title="WhatsApp Harish Bhikan Bagul"
                             >
                                 <svg
                                     className="w-4 h-4 fill-current text-white"

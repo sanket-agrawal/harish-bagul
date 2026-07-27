@@ -28,23 +28,25 @@ export default function SEOModal({ isOpen, onClose }: SEOModalProps) {
                 </h3>
 
                 <p className="text-xs text-slate-600 mb-4 leading-relaxed">
-                    This web application contains pre-configured Schema.org JSON-LD structured data to maximize Google Search rich snippet rankings and local business search visibility for Harish Bagul & Apollo Inffratech.
+                    This web application contains pre-configured Schema.org JSON-LD structured data to maximize Google Search rich snippet rankings and local business search visibility for Harish Bhikan Bagul & Rambo Equipments.
                 </p>
 
                 <div className="bg-slate-900 border border-slate-800 rounded-xl p-4 font-mono text-xs text-emerald-400 overflow-x-auto">
                     <pre>{`{
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "name": "Apollo Inffratech & Carmix Heavy Equipment - Harish Bagul",
-  "image": "/assets/images/loader.png",
+  "name": "Rambo Equipments Pvt. Ltd. & Apollo Concrete Solutions - Harish Bhikan Bagul",
+  "image": "/assets/images/carmix-23fx.jpg",
   "description": "Concrete construction equipment digital catalog & sales",
-  "telephone": "+91-9099071618",
-  "email": "info@apolloinffratech.com",
+  "telephone": "+91-9168360417",
+  "email": "harishbagul79496@gmail.com",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Ahmedabad-Mehsana State Highway",
-    "addressLocality": "Mehsana",
-    "addressRegion": "Gujarat"
+    "streetAddress": "Row House No. 101 & 102, Sr. No. 54, Dawat Hotel Lane, Near Nikhil Garden, Opp. Sudarshan Enclave Co-op. Hsg. Soc., Vadgaon Budruk",
+    "addressLocality": "Pune",
+    "addressRegion": "Maharashtra",
+    "postalCode": "411041",
+    "addressCountry": "IN"
   }
 }`}</pre>
                 </div>

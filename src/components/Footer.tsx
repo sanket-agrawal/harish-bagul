@@ -13,15 +13,15 @@ export default function Footer() {
                     {/* Col 1 */}
                     <div className="md:col-span-1">
                         <a href="#" className="flex items-center gap-3 mb-4">
-                            <div className="w-9 h-9 bg-gradient-to-br from-amber-500 to-orange-600 rounded-lg flex items-center justify-center text-white font-black text-lg">
-                                A
+                            <div className="w-9 h-9 bg-gradient-to-br from-slate-900 to-amber-600 rounded-lg flex items-center justify-center text-white font-black text-lg">
+                                R
                             </div>
                             <span className="font-extrabold text-lg tracking-tight text-white">
-                                APOLLO <span className="text-amber-500">INFFRATECH</span>
+                                RAMBO <span className="text-amber-500">EQUIPMENTS</span>
                             </span>
                         </a>
                         <p className="text-xs text-slate-400 leading-relaxed">
-                            Authorized concrete construction equipment digital catalog & direct sales led by <strong>{CLIENT_INFO.ownerName}</strong>. Joint ventures with Carmix (Italy), Zenith (Germany), and HawkeyePedershaab (USA).
+                            Authorized concrete construction equipment digital catalog & direct sales led by <strong>{CLIENT_INFO.ownerName}</strong>. Representing Rambo Equipments and Apollo Concrete Solutions.
                         </p>
                     </div>
 
@@ -52,7 +52,7 @@ export default function Footer() {
                     <div>
                         <h4 className="text-sm font-bold text-white mb-4">Corporate Office & Sales</h4>
                         <p className="text-xs text-slate-400 leading-relaxed">
-                            <strong>Sales Director: {CLIENT_INFO.ownerName}</strong><br />
+                            <strong>Sales Executive: {CLIENT_INFO.ownerName}</strong><br />
                             {CLIENT_INFO.headquarters}<br />
                             Phone: {CLIENT_INFO.phone}<br />
                             Email: {CLIENT_INFO.email}<br />
@@ -63,7 +63,7 @@ export default function Footer() {
                 </div>
 
                 <div className="pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
-                    <p>&copy; 2026 {CLIENT_INFO.groupBrand} & Harish Bagul. All rights reserved.</p>
+                    <p>&copy; 2026 {CLIENT_INFO.groupBrand} & {CLIENT_INFO.ownerName}. All rights reserved.</p>
                 </div>
 
             </div>

@@ -1,62 +1,161 @@
 import { MachineryItem, TestimonialItem, VideoShowcaseItem } from './types';
 
 export const CLIENT_INFO = {
-    ownerName: "Harish Bagul",
-    companyName: "Apollo Inffratech & Carmix Heavy Equipment",
-    groupBrand: "Apollo Inffratech Group",
+    ownerName: "Harish Bhikan Bagul",
+    companyName: "Rambo Equipments Pvt. Ltd. & Apollo Concrete Solutions",
+    groupBrand: "Rambo Equipments & Apollo Concrete Solutions",
     tagline: "Empowering Infrastructure with Global Technology Excellence",
-    headquarters: "Ahmedabad-Mehsana State Highway, Rajpur, Mehsana, Gujarat, India",
+    headquarters: "Row House No. 101 & 102, Sr. No. 54, Dawat Hotel Lane, Near Nikhil Garden, Opp. Sudarshan Enclave Co-op. Hsg. Soc., Vadgaon Budruk, Pune 411041",
     phone: "+91 91683 60417",
     phoneClean: "919168360417",
-    email: "info@apolloinffratech.com",
+    email: "harishbagul79496@gmail.com",
     website: "www.apolloinffratech.com",
-    whatsappLink: "https://wa.me/919168360417?text=Hello%20Harish%20Bagul,%20I%20visited%20your%20Apollo%20Inffratech%20%26%20Carmix%20catalog%20and%20would%20like%20to%20inquire%20about%20machinery."
+    whatsappLink: "https://wa.me/919168360417?text=Hello%20Harish%20Bhikan%20Bagul,%20I%20visited%20your%20Rambo%20Equipments%20%26%20Apollo%20Concrete%20Solutions%20catalog%20and%20would%20like%20to%20inquire%20about%20machinery."
 };
 
 export const MACHINERY_CATALOG: MachineryItem[] = [
-    // 1. Apollo Carmix 45FX
+    // 1. Apollo Carmix 23FX
     {
-        id: 'carmix-45fx',
-        name: 'Apollo Carmix 45FX Self-Loading Mobile Concrete Mixer',
+        id: 'carmix-23fx',
+        name: 'Apollo Carmix 23FX Self-Loading Mobile Concrete Mixer',
         brand: 'Apollo Carmix (Italy JV)',
         category: 'carmix-mixers',
         categoryLabel: 'Self-Loading Mobile Mixers',
-        type: '4x4x4 Self-Loading Mobile Mixer',
-        tagline: '4.6 m³ Batch Yield with 270° Drum Rotation & Electronic Weighing Printer',
-        tonnage: 8,
+        type: '4x4 Self-Loading Mobile Mixer',
+        tagline: '2.3 m³ Batch Yield with Reversible Seat & Kirloskar Turbocharged Engine',
+        tonnage: 5.6,
+        tonnageLabel: '2.3 m³ Batch Yield',
+        enginePower: '49 HP Kirloskar Turbo Diesel',
+        bucketCapacity: '400 L Loading Shovel',
+        fuelType: 'Diesel Off-Road',
+        status: 'In Stock',
+        badgeColor: 'green',
+        mainImage: '/assets/images/carmix-23fx.jpg',
+        pdfBrochure: '/assets/docs/APOLLO 23FX.pdf',
+        gallery: ['/assets/images/carmix-23fx.jpg'],
+        youtubeVideoId: 'L_LUpnjgPso',
+        youtubeTitle: 'Apollo Carmix 23FX Mobile Concrete Mixer Demo',
+        specs: {
+            'Concrete Yield per Batch': '2.3 m³ (2,300 Liters)',
+            'Drum Volume': '3,000 Liters',
+            'Engine': 'Kirloskar 4R810T BSV, 49 HP @ 2200 rpm, Water cooled, Turbo Charged',
+            'Transmission': 'Hydrostatic 4x4',
+            'Speed': 'Working: 0-10 km/h | Road: 0-27 km/h',
+            'Shovel Capacity': '400 Liters',
+            'Tyres': 'Off Road Type, 12.5-20 PR 12',
+            'Steering': 'Hydraulic 3-Way (external radius: 4450 mm)',
+            'Tanks Capacities': 'Water: 2x225 L | Diesel: 95 L | Hyd Oil: 70 L',
+            'Operating Weight': '5,600 kg (Unladen, equally distributed on both axles)',
+            'Electric System': '12 Volt, 150 Ah battery',
+            'Chute': 'Slewing and hydraulically tilting',
+            'Water System': 'Self contained Water Pump, Water Meter, Washing Outlet',
+            'Gradeability': '30% Fully loaded (16-18 degrees)',
+            'Driving Seat': 'Reversible seat with automatic inversion of hydraulic steering circuit'
+        },
+        features: [
+            'Double Helical Arrangement with low inclination of drum for better mixing',
+            'Height and inclination angle adjustable Ergonomic Panel, comfortable for operator',
+            'Easily Accessible Engine compared to various other mixers available in the market',
+            'V-Shape articulated bucket with Hydraulic Shutter Gate to avoid spillage & better loading'
+        ],
+        description: 'Compact and highly maneuverable, the Apollo Carmix 23FX is ideal for small to medium construction sites, narrow lanes, and remote projects.'
+    },
+
+    // 2. Apollo Carmix 30FX
+    {
+        id: 'carmix-30fx',
+        name: 'Apollo Carmix 30FX Self-Loading Mobile Concrete Mixer',
+        brand: 'Apollo Carmix (Italy JV)',
+        category: 'carmix-mixers',
+        categoryLabel: 'Self-Loading Mobile Mixers',
+        type: '4x4 Self-Loading Mobile Mixer',
+        tagline: '3.0 m³ Batch Yield with Reversible Seat & Mahindra Turbocharged Engine',
+        tonnage: 5.9,
+        tonnageLabel: '3.0 m³ Batch Yield',
+        enginePower: '74.5 HP Mahindra Turbo Diesel',
+        bucketCapacity: '400 L Loading Shovel',
+        fuelType: 'Diesel Off-Road',
+        status: 'In Stock',
+        badgeColor: 'green',
+        mainImage: '/assets/images/carmix-30fx.jpg',
+        pdfBrochure: '/assets/docs/APOLLO 23FX.pdf',
+        gallery: ['/assets/images/carmix-30fx.jpg'],
+        youtubeVideoId: 'kJQP7kiw5Fk',
+        youtubeTitle: 'Apollo Carmix 30FX Mobile Concrete Mixer Demo',
+        specs: {
+            'Concrete Yield per Batch': '3.0 m³ (3,000 Liters)',
+            'Drum Volume': '4,080 Liters',
+            'Engine': 'Mahindra & Mahindra MCVNC35TI074CE5, 74.5 HP @ 2200 rpm, Water cooled, Turbo Charged',
+            'Transmission': 'Hydrostatic 4x4',
+            'Speed': 'Working: 0-10 km/h | Road: 0-27 km/h',
+            'Shovel Capacity': '400 Liters',
+            'Tyres': 'Off Road Type, 12.5-20 PR 12',
+            'Steering': 'Hydraulic 3-Way (external radius: 4450 mm)',
+            'Tanks Capacities': 'Water: 2x275 L | Diesel: 95 L | Hyd Oil: 70 L',
+            'Operating Weight': '5,900 kg (Unladen, equally distributed on both axles)',
+            'Electric System': '12 Volt, 180 Ah battery',
+            'Chute': 'Slewing and hydraulically tilting',
+            'Water System': 'Self contained Water Pump, Water Meter, Washing Outlet',
+            'Gradeability': '30% Fully loaded (16-18 degrees)',
+            'Driving Seat': 'Reversible seat with automatic inversion of hydraulic steering circuit'
+        },
+        features: [
+            'Double Helical Arrangement with low inclination of drum for better mixing',
+            'Height and inclination angle adjustable Ergonomic Panel, comfortable for operator',
+            'Easily Accessible Engine compared to various other mixers available in the market',
+            'V-Shape articulated bucket with Hydraulic Shutter Gate to avoid spillage & better loading'
+        ],
+        description: 'The Apollo Carmix 30FX delivers balanced performance and advanced automation for improved productivity, with a robust 3.0 m³ batch capacity.'
+    },
+
+    // 3. Apollo Carmix 46FX
+    {
+        id: 'carmix-46fx',
+        name: 'Apollo Carmix 46FX Self-Loading Mobile Concrete Mixer',
+        brand: 'Apollo Carmix (Italy JV)',
+        category: 'carmix-mixers',
+        categoryLabel: 'Self-Loading Mobile Mixers',
+        type: '4x4 Self-Loading Mobile Mixer',
+        tagline: '4.6 m³ Batch Yield with Reversible Seat & Mahindra 112 HP Turbo Engine',
+        tonnage: 7.79,
         tonnageLabel: '4.6 m³ Batch Yield',
-        enginePower: '110 HP Perkins Turbo Diesel',
+        enginePower: '112 HP Mahindra Turbo Diesel',
         bucketCapacity: '600 L Loading Shovel',
         fuelType: 'Diesel Off-Road',
         status: 'In Stock',
         badgeColor: 'green',
-        mainImage: '/assets/images/loader.png',
-        pdfBrochure: '/assets/docs/carmix_catalog.pdf',
-        gallery: ['/assets/images/loader.png', '/assets/images/crane.png'],
+        mainImage: '/assets/images/carmix-46fx.jpg',
+        pdfBrochure: '/assets/docs/APOLLO 23FX.pdf',
+        gallery: ['/assets/images/carmix-46fx.jpg'],
         youtubeVideoId: 'L_LUpnjgPso',
-        youtubeTitle: 'Apollo Carmix 45FX On-Site Concrete Pouring',
+        youtubeTitle: 'Apollo Carmix 46FX On-Site Concrete Pouring',
         specs: {
             'Concrete Yield per Batch': '4.6 m³ (4,600 Liters)',
-            'Drum Rotation': '270° Slewing Drum for Discharge on 4 Sides',
-            'Engine': 'Perkins 110 HP Turbo Diesel Engine',
-            'Transmission': 'Hydrostatic 4x4x4 All-Wheel Drive & Steering',
-            'Weighing System': 'Load Cells + Electronic Batch Printer',
+            'Drum Volume': '6,235 Liters',
+            'Engine': 'Mahindra & Mahindra MCVNC35TI112CE5, 112 HP @ 2200 rpm, Water cooled, Turbo Charged',
+            'Transmission': 'Hydrostatic 4x4',
+            'Speed': 'Working: 0-9 km/h | Road: 0-26 km/h',
             'Shovel Capacity': '600 Liters with Hydraulic Gate',
-            'Travel Speed': '0 to 25 km/h Dual Speed',
-            'Gradeability': '30% Loaded',
-            'Water Tank Capacity': '800 Liters with High Pressure Wash'
+            'Tyres': 'Off Road Type, 16/70-20 PR 16',
+            'Steering': 'Hydraulic 3-Way (external radius: 4800 mm)',
+            'Tanks Capacities': 'Water: 2x580 L | Diesel: 130 L | Hyd Oil: 85 L',
+            'Operating Weight': '7,790 kg (Unladen, equally distributed on both axles)',
+            'Electric System': '12 Volt, 180 Ah battery',
+            'Chute': 'Slewing and hydraulically tilting',
+            'Water System': 'Self contained Water Pump, Water Meter, Washing Outlet',
+            'Gradeability': '30% Fully loaded (16-18 degrees)',
+            'Driving Seat': 'Reversible seat with automatic inversion of hydraulic steering circuit'
         },
         features: [
-            '270° Slewing Drum allows discharge on all 4 sides without moving the machine',
-            'On-board Electronic Weighing System with digital batch ticket printer',
-            'Low drum inclination angle for homogeneous belly-mixing action',
-            'Off-road 4x4x4 all-wheel drive & crab steering for narrow job sites',
-            'Reduces concrete production costs by eliminating ready-mix transport delays'
+            'Double Helical Arrangement with low inclination of drum for better mixing',
+            'Height and inclination angle adjustable Ergonomic Panel, comfortable for operator',
+            'Easily Accessible Engine compared to various other mixers available in the market',
+            'V-Shape articulated bucket with Hydraulic Shutter Gate to avoid spillage & better loading'
         ],
-        description: 'The gold standard in self-loading mobile concrete mixers. The Apollo Carmix 45FX loads, weighs, mixes, transports, and pours 4.6 m³ of certified quality concrete on-site with minimal labor.'
+        description: 'The flagship model in self-loading mixers, the Apollo Carmix 46FX is designed for large-scale concrete production with maximum durability and high-capacity output.'
     },
 
-    // 2. Apollo Carmix 3.5 TT
+    // 4. Apollo Carmix 3.5 TT
     {
         id: 'carmix-35tt',
         name: 'Apollo Carmix 3.5 TT Mobile Concrete Mixer',
@@ -326,7 +425,7 @@ export const MACHINERY_CATALOG: MachineryItem[] = [
 export const TESTIMONIALS_DATA: TestimonialItem[] = [
     {
         id: 1,
-        quote: "We purchased 4 units of Apollo Carmix 45FX self-loading mixers for our mountain road project. The 270° drum swivel and on-board electronic weigh printer allowed us to pour certified concrete in places where ready-mix transit trucks couldn't reach!",
+        quote: "We purchased 4 units of Apollo Carmix 46FX self-loading mixers for our mountain road project. The 270° drum swivel and on-board electronic weigh printer allowed us to pour certified concrete in places where ready-mix transit trucks couldn't reach!",
         clientName: "Rajesh Sharma",
         designation: "General Manager Equipment",
         company: "National Highway Infra Developers",
@@ -336,7 +435,7 @@ export const TESTIMONIALS_DATA: TestimonialItem[] = [
     },
     {
         id: 2,
-        quote: "Harish Bagul and the Apollo team provided top-notch service for our ATP 60 In-Line Batching Plant. The twin-shaft mixer gives us consistent 60 m³/hr output day after day.",
+        quote: "Harish Bhikan Bagul and the Apollo Concrete Solutions team provided top-notch service for our ATP 60 In-Line Batching Plant. The twin-shaft mixer gives us consistent 60 m³/hr output day after day.",
         clientName: "Vikramaditya Rao",
         designation: "Managing Director",
         company: "Apex Ready Mix Concrete Pvt Ltd",
@@ -360,10 +459,10 @@ export const YOUTUBE_SHOWCASE: VideoShowcaseItem[] = [
     {
         id: 'vid-1',
         youtubeId: 'L_LUpnjgPso',
-        title: 'Apollo Carmix 45FX Self-Loading Mobile Mixer Demo',
+        title: 'Apollo Carmix 46FX Self-Loading Mobile Mixer Demo',
         category: 'Carmix Mixers',
         duration: '04:15',
-        thumbnail: '/assets/images/loader.png',
+        thumbnail: '/assets/images/carmix-46fx.jpg',
         description: 'Watch the 4.6 m³ self-loading mixer weigh, mix, and pour concrete on an active job site.'
     },
     {

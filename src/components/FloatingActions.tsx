@@ -8,17 +8,17 @@ export default function FloatingActions() {
     return (
         <div className="fixed bottom-6 right-6 z-40 flex flex-col gap-3 items-end">
             
-            {/* Call Harish Bagul Button */}
+            {/* Call Harish Bhikan Bagul Button */}
             <a
                 href={`tel:${CLIENT_INFO.phoneClean}`}
                 className="w-12 h-12 rounded-full bg-slate-900 hover:bg-slate-800 text-amber-500 border border-slate-700 flex items-center justify-center shadow-xl hover:scale-110 active:scale-95 transition-all group relative"
-                aria-label="Call Harish Bagul"
-                title="Call Harish Bagul"
+                aria-label="Call Harish Bhikan Bagul"
+                title="Call Harish Bhikan Bagul"
             >
                 <Phone className="w-5 h-5 fill-amber-500 text-amber-500" />
                 
                 <span className="absolute right-14 bg-slate-900 text-white text-xs font-bold px-3 py-1.5 rounded-lg shadow-md border border-slate-700 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
-                    Call Harish Bagul
+                    Call Harish Bhikan Bagul
                 </span>
             </a>
 
@@ -28,8 +28,8 @@ export default function FloatingActions() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#20ba5a] text-white flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all relative group"
-                aria-label="WhatsApp Harish Bagul"
-                title="WhatsApp Harish Bagul"
+                aria-label="WhatsApp Harish Bhikan Bagul"
+                title="WhatsApp Harish Bhikan Bagul"
             >
                 <span className="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-25"></span>
                 
@@ -43,7 +43,7 @@ export default function FloatingActions() {
                 </svg>
                 
                 <span className="absolute right-16 bg-slate-900 text-white text-xs font-bold px-3 py-1.5 rounded-lg shadow-md border border-slate-700 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
-                    WhatsApp Harish Bagul
+                    WhatsApp Harish Bhikan Bagul
                 </span>
             </a>
 
